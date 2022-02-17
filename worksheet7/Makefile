@@ -8,7 +8,7 @@ OBJS=  $(STARTUP) stm32f10x_rcc.o stm32f10x_gpio.o stm32f10x_tim.o misc.o stm32f
 
 # Tool path
 
-TOOLROOT=/usr/local/bin/
+TOOLROOT=/usr/bin
 
 # Library path
 
