@@ -4,8 +4,7 @@ ELF=demo.elf
 
 # object files
 
-OBJS=  $(STARTUP) stm32f10x_rcc.o stm32f10x_gpio.o stm32f10x_tim.o misc.o stm32f10x_exti.o main.o 
-
+OBJS=  $(STARTUP) stm32f10x_rcc.o stm32f10x_gpio.o stm32f10x_tim.o misc.o stm32f10x_exti.o buttona.o
 # Tool path
 
 TOOLROOT=/usr/bin
